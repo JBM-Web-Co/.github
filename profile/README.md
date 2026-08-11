@@ -14,9 +14,9 @@ No lock-in contracts. Clear, fixed pricing. Fast turnaround.
 
 ## Recent work
 
+- [Jake's Cafe](https://www.jakemayled.dev/)
 - [MTB Earthmoving](https://mtb-earthmoving.vercel.app)
 - [J&H Rural Earthmoving](https://j-h-rural-earthmoving.vercel.app)
-- [Wedgetail Technologies](https://github.com/JBM-Web-Co/wedgetail-technologies)
 
 ## Tech we build with
 
